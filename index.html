@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Form Section -->
+    <div class="form-section">
+        <h2>AI Resume Builder</h2>
+
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="summary" placeholder="Profile Summary"></textarea>
+        <input type="text" id="education" placeholder="Education">
+        <input type="text" id="skills" placeholder="Skills (comma separated)">
+
+        <button onclick="generateResume()">Generate Resume</button>
+    </div>
+
+    <!-- Resume Preview -->
+    <div class="resume-section" id="resume">
+        <h2 id="r-name">Your Name</h2>
+        <p id="r-email"></p>
+        <p id="r-phone"></p>
+
+        <h3>Summary</h3>
+        <p id="r-summary"></p>
+
+        <h3>Education</h3>
+        <p id="r-education"></p>
+
+        <h3>Skills</h3>
+        <ul id="r-skills"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
